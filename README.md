@@ -57,18 +57,20 @@ El formulario muestra el promedio y el estado del estudiante actual. También pr
 
 ### Registro de estudiante aprobado
 
-![Formulario con un estudiante aprobado registrado](capturas/registro-aprobado.png)
+![Formulario con un estudiante aprobado registrado](Screenshot%202026-12-17%20174917.png)
 
 ### Confirmación para registrar un promedio menor de 70
 
-![Mensaje de confirmación para registrar a un estudiante reprobado](capturas/confirmacion-reprobado.png)
+![Mensaje de confirmación para registrar a un estudiante reprobado](Screenshot%202026-12-17%20180433.png)
 
 ### Resumen con los tres estudiantes del caso de prueba
 
-![Tres estudiantes registrados con los resultados del curso](capturas/tres-estudiantes-registrados.png)
+![Tres estudiantes registrados con los resultados del curso](Screenshot%202026-12-17%20180839.png)
 
 ### Mensaje con el resumen del curso
 
-![Ventana con el resumen final del curso](capturas/resumen-del-curso.png)
+![Ventana con el resumen final del curso](Screenshot%202026-12-17%20180914.png)
+
+
 
 
